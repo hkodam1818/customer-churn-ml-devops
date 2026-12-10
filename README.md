@@ -160,8 +160,7 @@ The pipeline runs automatically when code is pushed to the main branch or when a
 ### Step 1: Clone the repository
 
 ```bash
-git clone https://github.com/Parinita2425/customer-churn-prediction-devops.git
-```
+git clone https://github.com/hkodam1818/customer-churn-ml-devops.git
 
 ### Step 2: Navigate to the project
 
@@ -212,7 +211,7 @@ http://localhost:5000
 
 IT Engineering Student
 
-GitHub:GitHub: https://github.com/hkodam1818
+GitHub:GitHub: https://github.com/hkodam1818git add README.md
 
 ## 13. Conclusion
 
