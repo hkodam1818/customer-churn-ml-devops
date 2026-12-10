@@ -208,11 +208,11 @@ http://localhost:5000
 
 ## 12. Author
 
-**Parinita Ganesh Gurram**
+**Hasini Kodam**
 
 IT Engineering Student
 
-GitHub: https://github.com/Parinita2425
+GitHub:GitHub: https://github.com/hkodam1818
 
 ## 13. Conclusion
 
